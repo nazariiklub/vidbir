@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оцінка Vidbir 2026</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2 class="main-txt" >National Vidbir Rate</h2>
+    <div class="table-wrapper">
+    <table id="scoreTable">
+        <thead>
+            <tr class="font-clr">
+                <th>Artists (name + song)</th>
+                <th>Performance</th>
+                <th>Song</th>
+                <th>Vocals</th>
+                <th>Personal Impression</th>
+                <th>Overall Rating</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td contenteditable="true">1. Valeriya Force – “Open Our Hearts”</td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td contenteditable="true">2. MOLODI – “THE LEGENDS”</td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td contenteditable="true">3. Monokate – “TYT”</td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td contenteditable="true">4. The Elliens – “Crawling Whispers”</td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td contenteditable="true">5. LAUD – “Lightkeeper”</td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td contenteditable="true">6. LELÉKA – “Ridnym”</td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td contenteditable="true">7. Mr. Vel – “Do or Done”</td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td contenteditable="true">8. KHAYAT – “Hertsi”</td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td contenteditable="true">9. Jerry Heil – “CATHARTICUS (prayer)”</td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td contenteditable="true">10. ShchukaRyba – “Moia zemlia”</td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td><input type="number" min="-1" max="10" step="1" value="0" onblur="validateInput(this)"></td>
+                <td>0</td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+    <div class="btns" >
+        <button class="btn1" onclick="clearTable()">Очистити</button>
+        <button class="btn2" onclick="downloadPDF()">Download PDF</button>
+    </div>
+    
+
+    <script src="script.js" ></script>
+</body>
+</html>
