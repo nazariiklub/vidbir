@@ -12,17 +12,20 @@ function validateInput(input) {
 function calculateScores() {
     const table = document.getElementById('scoreTable');
     const rows = table.getElementsByTagName('tr');
+
     for (let i = 1; i < rows.length; i++) {
         const cells = rows[i].getElementsByTagName('td');
         const inputs = rows[i].getElementsByTagName('input');
+
         let sum = 0;
         for (let j = 0; j < inputs.length; j++) {
-            const score = parseInt(inputs[j].value) || 0;
-            sum += score;
+            sum += parseInt(inputs[j].value) || 0;
         }
-        cells[5].innerText = sum;
+
+        cells[6].innerText = sum; 
     }
 }
+
 
 
 function saveTable() {
@@ -36,10 +39,11 @@ function saveTable() {
             name: cells[0].innerText,
             scores: []
         };
-        for (let j = 0; j < 4; j++) { 
-            const input = cells[j + 1].querySelector('input');
-            rowData.scores.push(input ? input.value : "0");
-        }
+        for (let j = 0; j < 5; j++) {
+    const input = cells[j + 1].querySelector('input');
+    rowData.scores.push(input ? input.value : "0");
+}
+
         data.push(rowData);
     }
 
@@ -58,10 +62,11 @@ function loadTable() {
         const rowData = data[i];
         const cells = rows[i + 1].getElementsByTagName('td');
         cells[0].innerText = rowData.name;
-        for (let j = 0; j < 4; j++) {
-            const input = cells[j + 1].querySelector('input');
-            if (input) input.value = rowData.scores[j];
-        }
+        for (let j = 0; j < 5; j++) {
+    const input = cells[j + 1].querySelector('input');
+    if (input) input.value = rowData.scores[j];
+}
+
     }
 
     calculateScores();
@@ -73,7 +78,7 @@ function downloadPDF() {
     const doc = new jsPDF();
 
     doc.setFontSize(16);
-    doc.text('Оцінка Vidbir 2026 (фінал 7 лютого 2026)', 14, 20);
+    doc.text('My Vidbir 2026 rating', 20, 20);
 
     const table = document.getElementById('scoreTable');
     const data = [];
@@ -99,6 +104,8 @@ function downloadPDF() {
         data.push(rowData);
     });
 
+
+    
     doc.autoTable({
         head: [headers],
         body: data,
@@ -135,15 +142,13 @@ function clearTable() {
     for (let i = 1; i < rows.length; i++) {
         const cells = rows[i].getElementsByTagName('td');
 
-
-        for (let j = 1; j <= 4; j++) {
+        for (let j = 1; j <= 5; j++) {
             const input = cells[j].querySelector('input');
             if (input) input.value = 0;
         }
-
-
-        cells[5].innerText = 0;
+        cells[6].innerText = 0;
     }
 
     localStorage.removeItem('vidbir2026');
 }
+
